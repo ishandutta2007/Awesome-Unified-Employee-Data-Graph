@@ -1,6 +1,13 @@
-# Awesome-Unified-Employee-Data-Graph
+![Awesome Unified Employee Data Graph Banner](assets/banner.svg)
 
-## Top Unified Employee Data Graph Tools Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌐 Awesome-Unified-Employee-Data-Graph
+
+## 🚀 Top Unified Employee Data Graph Tools Ecosystem
 
 
 
@@ -28,79 +35,42 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 
-- [How to Contribute](#how-to-contribute)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 
-- [Disclaimer](#disclaimer)
+- [🤝 How to Contribute](#-how-to-contribute)
 
+- [⭐ Star History](#-star-history)
 
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
-
-
-
-- **[Rippling (Employee Graph)](https://rippling.com)**  
-
-  Unified workforce platform built on a connected Employee Graph that automatically links HR, payroll, benefits, spend, and IT app/device access to every worker profile.
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-- **[Workday HCM](https://workday.com)**  
+## 📊 Sector Overview & Market Dynamics
 
-  Enterprise cloud platform powered by an object-oriented data core connecting worker records, organizational hierarchies, skills, compensation, and financial data.
+The global Human Capital Management (HCM) and HRIS market—which underpins unified employee data graphs—is estimated at **$34.4B–$49.3B in 2026** (up from ~$31.5B–$45.1B in 2025, growing at an ~8.5%–9.5% CAGR). While the upper enterprise tier is **moderately concentrated** around a few mega-vendors (Oracle, SAP, ADP, Workday, and UKG controlling ~40%–50% of global share), the broader landscape remains **fragmented** across thousands of mid-market, regional payroll, and specialized point-solution providers.
 
+## ☁️ SaaS/Hosted Platforms
 
-
-- **[ChartHop](https://charthop.com)**  
-
-  People operations and org-charting platform that unifies HRIS, ATS, and payroll data into a dynamic visual employee graph for headcount planning and compensation.
-
-
-
-- **[BambooHR](https://bamboohr.com)**  
-
-  All-in-one cloud HRIS centralizing employee profiles, reporting structures, onboarding workflows, time off, performance, and payroll in one system of record.
-
-
-
-- **[HiBob](https://hibob.com)**  
-
-  Modern cloud HR platform connecting core employee records, interactive org charts, compensation bands, engagement, and global workforce planning.
-
-
-
-- **[Deel](https://deel.com)**  
-
-  Global workforce platform unifying direct employees, EOR workers, and international contractors into a single cross-border employee directory and payroll graph.
-
-
-
-- **[SAP SuccessFactors](https://sap.com)**  
-
-  Enterprise cloud HCM suite linking core employee central data, organizational structures, talent intelligence, and global payroll across complex enterprises.
-
-
-
-- **[Oracle Fusion Cloud HCM](https://oracle.com)**  
-
-  Unified cloud human capital management platform connecting worker records, skills graphs, workforce modeling, and payroll on a single data model.
-
-
-
-- **[ADP Lyric HCM](https://adp.com)**  
-
-  AI-driven global HCM platform built on a flexible workforce data foundation linking skills, teams, organizational structures, and payroll.
-
-
-
-- **[UKG Pro](https://ukg.com)**  
-
-  Enterprise HCM and workforce management suite connecting employee profiles, scheduling hierarchies, payroll, and people analytics.
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Fusion Cloud HCM](https://oracle.com)** | Unified cloud human capital management platform connecting worker records, skills graphs, workforce modeling, and payroll on a single data model. | ~$13–$15 PEPM (list price for Core HR; negotiated ~$6–$15 PEPM; 1,000-employee minimum) | No free tier or self-serve free trial; guided demo / sales-provisioned PoC only. | ~$67.36B annual revenue (FY2026) |
+| **[SAP SuccessFactors](https://sap.com)** | Enterprise cloud HCM suite linking core employee central data, organizational structures, talent intelligence, and global payroll across complex enterprises. | ~$6.30/user/month (Employee Central Core HR); full suite ~$28–$38 PEPM | 30-day basic cloud trial (shared tenant with sample data; no admin config, integrations, or AI features). | ~$40B–$41.6B annual revenue (€36.80B FY2025) |
+| **[ADP Lyric HCM](https://adp.com)** | AI-driven global HCM platform built on a flexible workforce data foundation linking skills, teams, organizational structures, and payroll. | Custom enterprise quote (positioned above ADP Workforce Now's ~$18–$30 PEPM; 1,000+ employees) | No free tier or free trial; guided discovery & custom demo only. | ~$21.95B annual revenue (FY2026) |
+| **[Workday HCM](https://workday.com)** | Enterprise cloud platform powered by an object-oriented data core connecting worker records, organizational hierarchies, skills, compensation, and financial data. | ~$14–$45+ PEPM (Core HCM benchmark; ~$100K+/yr minimum for mid-market) | No free tier or free trial for Core HCM (30-day free trial available for Adaptive Planning only). | ~$9.6B annual revenue (~$42B–$45B market cap) |
+| **[UKG Pro](https://ukg.com)** | Enterprise HCM and workforce management suite connecting employee profiles, scheduling hierarchies, payroll, and people analytics. | ~$27–$41+ PEPM (Core HR/Payroll/WFM bundles) | No free tier or free trial; custom sales demo only. | ~$4B–$5B+ est. annual revenue (private) |
+| **[Deel](https://deel.com)** | Global workforce platform unifying direct employees, EOR workers, and international contractors into a single cross-border employee directory and payroll graph. | $5–$29 PEPM (paid HRIS tiers; Contractor Mgmt $49/mo; EOR $599/mo) | Free-forever Deel HR Core tier for basic global HR records, org charts & time-off tracking (no self-serve trial for paid EOR/Contractor tiers). | ~$1.5B ARR ($17.3B valuation) |
+| **[Rippling (Employee Graph)](https://rippling.com)** | Unified workforce platform built on a connected Employee Graph that automatically links HR, payroll, benefits, spend, and IT app/device access to every worker profile. | $8/employee/month (base platform + monthly base fee; bundled SMB avg $15–$35+ PEPM) | No free tier or self-serve trial for HR/Payroll; 14-day free trial for standalone IT products (Device/IAM) only. | $1B+ ARR ($16.8B valuation) |
+| **[HiBob](https://hibob.com)** | Modern cloud HR platform connecting core employee records, interactive org charts, compensation bands, engagement, and global workforce planning. | ~$16–$25 PEPM (estimated core platform) | No free tier or free trial; personalized product demo only. | ~$400M+ ARR ($3.2B valuation) |
+| **[BambooHR](https://bamboohr.com)** | All-in-one cloud HRIS centralizing employee profiles, reporting structures, onboarding workflows, time off, performance, and payroll in one system of record. | $250/month flat (≤25 employees, Core) or ~$10.00–$10.25 PEPM (26+ employees, Core) | No free tier or self-serve free trial; guided demo with temporary evaluation sandbox available via sales. | ~$358M–$590M est. ARR (~$1B+ valuation) |
+| **[ChartHop](https://charthop.com)** | People operations and org-charting platform that unifies HRIS, ATS, and payroll data into a dynamic visual employee graph for headcount planning and compensation. | ~$2–$5/employee/month (estimated baseline org chart/core) | No permanent free tier; 14-day free trial on entry packages (ChartHop Basic). | ~$6.5M–$8.5M est. ARR (~$260M valuation) |
 
 
 
@@ -250,7 +220,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -268,7 +238,20 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Unified-Employee-Data-Graph&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Unified-Employee-Data-Graph&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Unified-Employee-Data-Graph**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your team and community
+
+☕ You can also support my open-source work by buying me a coffee via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
+
+## ⚠️ Disclaimer
 
 
 
